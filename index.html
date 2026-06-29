@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Fatima Abdelkader — Global CS Director</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <span class="nav-logo">FA</span>
+      <ul class="nav-links">
+        <li><a href="#about"    data-i18n="nav_about">Profil</a></li>
+        <li><a href="#experience" data-i18n="nav_exp">Expérience</a></li>
+        <li><a href="#competences" data-i18n="nav_skills">Compétences</a></li>
+        <li><a href="#formation" data-i18n="nav_edu">Formation</a></li>
+        <li><a href="#contact"  data-i18n="nav_contact">Contact</a></li>
+      </ul>
+      <div class="nav-right">
+        <div class="lang-toggle">
+          <button class="lang-btn active" data-lang="fr">FR</button>
+          <span class="lang-sep">|</span>
+          <button class="lang-btn" data-lang="en">EN</button>
+        </div>
+        <button class="hamburger" id="hamburger"><i class="fas fa-bars"></i></button>
+      </div>
+    </div>
+    <ul class="nav-mobile" id="nav-mobile">
+      <li><a href="#about"      data-i18n="nav_about">Profil</a></li>
+      <li><a href="#experience" data-i18n="nav_exp">Expérience</a></li>
+      <li><a href="#competences" data-i18n="nav_skills">Compétences</a></li>
+      <li><a href="#formation"  data-i18n="nav_edu">Formation</a></li>
+      <li><a href="#contact"    data-i18n="nav_contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+      <div class="hero-avatar"><img src="assets/profile.png" alt="Fatima Abdelkader"/></div>
+      <p class="hero-tag" data-i18n="hero_tag">Global Executive</p>
+      <h1 class="hero-name">Fatima<br/><span>Abdelkader</span></h1>
+      <p class="hero-title" data-i18n-html="hero_title">Director, Global Customer Service<br/>CX Transformation · AI & Omnichannel Strategy</p>
+      <div class="hero-location"><i class="fas fa-map-marker-alt"></i> Le Cannet, France</div>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-num">30+</span><span class="stat-label" data-i18n="stat1">ans d'expérience</span></div>
+        <div class="stat"><span class="stat-num">6+</span><span class="stat-label" data-i18n="stat2">marques gérées</span></div>
+        <div class="stat"><span class="stat-num">+28%</span><span class="stat-label" data-i18n="stat3">OTIF amélioré</span></div>
+        <div class="stat"><span class="stat-num">98%</span><span class="stat-label" data-i18n="stat4">précision commandes</span></div>
+      </div>
+      <div class="hero-cta">
+        <a href="#contact" class="btn-primary" data-i18n="cta_contact">Me contacter</a>
+        <a href="#experience" class="btn-secondary" data-i18n="cta_exp">Voir mon parcours</a>
+      </div>
+    </div>
+    <div class="hero-scroll"><i class="fas fa-chevron-down"></i></div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="container">
+      <div class="section-label" data-i18n="about_label">À propos</div>
+      <h2 class="section-title" data-i18n="about_title">Profil Exécutif</h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p data-i18n-html="about_p1"></p>
+          <p data-i18n-html="about_p2"></p>
+          <p data-i18n-html="about_p3"></p>
+          <div class="langs">
+            <span class="lang"><i class="fas fa-globe"></i> <span data-i18n="lang_fr">Français — Natif</span></span>
+            <span class="lang"><i class="fas fa-globe"></i> <span data-i18n="lang_en">Anglais — C2</span></span>
+            <span class="lang"><i class="fas fa-globe"></i> <span data-i18n="lang_it">Italien — C2</span></span>
+            <span class="lang"><i class="fas fa-globe"></i> <span data-i18n="lang_es">Espagnol — B2</span></span>
+          </div>
+        </div>
+        <div class="about-cards">
+          <div class="about-card">
+            <i class="fas fa-users"></i>
+            <h3 data-i18n="card1_title">Leadership</h3>
+            <p data-i18n="card1_text">Management d'équipes jusqu'à 30 personnes, multiculturelles et multilingues</p>
+          </div>
+          <div class="about-card">
+            <i class="fas fa-robot"></i>
+            <h3 data-i18n="card2_title">IA & Automation</h3>
+            <p data-i18n="card2_text">Déploiement de chatbots, voice AI et workflows no-code dans des environnements CS</p>
+          </div>
+          <div class="about-card">
+            <i class="fas fa-chart-line"></i>
+            <h3 data-i18n="card3_title">Data & KPI</h3>
+            <p data-i18n="card3_text">Dashboards BI 360°, OKR stratégiques, pilotage par la donnée au niveau board</p>
+          </div>
+          <div class="about-card">
+            <i class="fas fa-globe-europe"></i>
+            <h3 data-i18n="card4_title">International</h3>
+            <p data-i18n="card4_text">EMEA, EEMEA, global — expérience dans 6 pays et de multiples marchés B2B/B2C</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience">
+    <div class="container">
+      <div class="section-label" data-i18n="exp_label">Parcours</div>
+      <h2 class="section-title" data-i18n="exp_title">Expérience Professionnelle</h2>
+      <div class="timeline">
+
+        <!-- JOB 1 -->
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date" data-i18n="job1_date">Jan 2024 — Juil 2025</div>
+          <div class="timeline-card">
+            <div class="tc-header">
+              <div>
+                <h3 data-i18n="job1_title">Director, Global Customer Service & Sales Operations</h3>
+                <p class="tc-company"><i class="fas fa-building"></i> 2 Ride Holding — Shark, Nolan, Bering, Segura, Cairn, Casco</p>
+                <p class="tc-location"><i class="fas fa-map-marker-alt"></i> <span data-i18n="job1_loc">France & Europe</span></p>
+              </div>
+              <span class="tc-badge" data-i18n="badge_latest">Dernier poste</span>
+            </div>
+            <ul class="tc-bullets">
+              <li data-i18n-html="job1_b1"></li>
+              <li data-i18n="job1_b2">Intégration IA et automatisation no-code : chatbot, voice automation, process automation</li>
+              <li data-i18n="job1_b3">Déploiement d'un modèle omnicanal et portail B2B Elastic Suite</li>
+              <li data-i18n="job1_b4">Dashboards BI 360° combinant KPIs opérationnels et métriques CLV</li>
+              <li data-i18n="job1_b5">Collaboration transverse avec Commercial & Marketing</li>
+            </ul>
+            <div class="tc-results">
+              <span><i class="fas fa-arrow-up"></i> OTIF +28%</span>
+              <span><i class="fas fa-arrow-up"></i> <span data-i18n="job1_r2">Couverture commandes +25%</span></span>
+              <span><i class="fas fa-arrow-down"></i> <span data-i18n="job1_r3">Créances en retard -35%</span></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- JOB 2 -->
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date" data-i18n="job2_date">Sep 2020 — Jan 2024</div>
+          <div class="timeline-card">
+            <div class="tc-header">
+              <div>
+                <h3 data-i18n="job2_title">Director, B2B & B2C Customer Operations — EEMEA</h3>
+                <p class="tc-company"><i class="fas fa-building"></i> Aqualung Group — Aqualung, Apex, Omer, Aquasphere</p>
+                <p class="tc-location"><i class="fas fa-map-marker-alt"></i> <span data-i18n="job2_loc">Sophia Antipolis, France</span></p>
+              </div>
+            </div>
+            <ul class="tc-bullets">
+              <li data-i18n-html="job2_b1"></li>
+              <li data-i18n="job2_b2">Transformation digitale : plateforme B2B, CRM, workflows crédit et litiges</li>
+              <li data-i18n="job2_b3">Lead OTC pour implémentation ERP — continuité opérationnelle assurée</li>
+              <li data-i18n="job2_b4">Gouvernance BPO/3PL et création d'un écosystème de dashboards décisionnels</li>
+            </ul>
+            <div class="tc-results">
+              <span><i class="fas fa-check"></i> <span data-i18n="job2_r1">Précision 98%</span></span>
+              <span><i class="fas fa-check"></i> OTIF 98%</span>
+              <span><i class="fas fa-arrow-down"></i> <span data-i18n="job2_r3">Commandes non traitées -30%</span></span>
+              <span><i class="fas fa-arrow-down"></i> <span data-i18n="job2_r4">Coûts -10%</span></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- JOB 3 -->
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date" data-i18n="job3_date">Mar 2018 — Août 2020</div>
+          <div class="timeline-card">
+            <div class="tc-header">
+              <div>
+                <h3 data-i18n="job3_title">Director, Customer Service — EMEA B2B</h3>
+                <p class="tc-company"><i class="fas fa-building"></i> Airwair International — Dr. Martens</p>
+                <p class="tc-location"><i class="fas fa-map-marker-alt"></i> <span data-i18n="job3_loc">Londres, Royaume-Uni</span></p>
+              </div>
+            </div>
+            <ul class="tc-bullets">
+              <li data-i18n-html="job3_b1"></li>
+              <li data-i18n-html="job3_b2"></li>
+              <li data-i18n="job3_b3">Stratégie satisfaction client : rétention +20%, litiges -20%</li>
+              <li data-i18n="job3_b4">Coaching, mentoring et programme de reconnaissance des performances</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- JOB 4 -->
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date" data-i18n="job4_date">Avr 2008 — Avr 2016</div>
+          <div class="timeline-card">
+            <div class="tc-header">
+              <div>
+                <h3 data-i18n="job4_title">Director, Customer Service EMEA — Multi-Marques B2B & B2C</h3>
+                <p class="tc-company"><i class="fas fa-building"></i> VF International — Vans, Reef, 7 For All Mankind</p>
+                <p class="tc-location"><i class="fas fa-map-marker-alt"></i> <span data-i18n="job4_loc">Suisse</span></p>
+              </div>
+            </div>
+            <ul class="tc-bullets">
+              <li data-i18n-html="job4_b1"></li>
+              <li data-i18n="job4_b2">Satisfaction client +15%, productivité équipe +25% via KPI tracking</li>
+              <li data-i18n="job4_b3">30+ concessions ECI déployées en 12 mois avec toutes les transactions EDI requises</li>
+              <li data-i18n="job4_b4">Implémentation CRM + programme retours produits (-20% litiges)</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- JOB 5 -->
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date" data-i18n="job5_date">Oct 2006 — Avr 2008</div>
+          <div class="timeline-card">
+            <div class="tc-header">
+              <div>
+                <h3 data-i18n="job5_title">EMEA Customer Relationship Coordinator</h3>
+                <p class="tc-company"><i class="fas fa-building"></i> KerrHawe / Sybron Dental</p>
+                <p class="tc-location"><i class="fas fa-map-marker-alt"></i> <span data-i18n="job5_loc">Suisse</span></p>
+              </div>
+            </div>
+            <ul class="tc-bullets">
+              <li data-i18n="job5_b1">Gestion de portefeuille B2B international dans le secteur dentaire</li>
+              <li data-i18n="job5_b2">Revenus +20% via account management proactif</li>
+              <li data-i18n="job5_b3">Taux de litige -30% grâce à la gestion des réclamations</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- JOB 6 -->
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date" data-i18n="job6_date">1993 — 2006</div>
+          <div class="timeline-card">
+            <div class="tc-header">
+              <div>
+                <h3 data-i18n="job6_title">Export Sales, Opérations & Traduction</h3>
+                <p class="tc-company"><i class="fas fa-building"></i> Materis Paints Italia | <span data-i18n="job6_company2">Traductrice indépendante</span></p>
+                <p class="tc-location"><i class="fas fa-map-marker-alt"></i> <span data-i18n="job6_loc">Italie</span></p>
+              </div>
+            </div>
+            <ul class="tc-bullets">
+              <li data-i18n="job6_b1">9 ans en ventes export internationales, logistique, relation client</li>
+              <li data-i18n="job6_b2">Lead ISO 9001 — marchés européens</li>
+              <li data-i18n="job6_b3">Traduction technique multilingue FR / EN / IT</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- COMPETENCES -->
+  <section id="competences">
+    <div class="container">
+      <div class="section-label" data-i18n="skills_label">Expertise</div>
+      <h2 class="section-title" data-i18n="skills_title">Compétences</h2>
+      <div class="skills-grid">
+        <div class="skill-group">
+          <h3><i class="fas fa-star"></i> <span data-i18n="skills_core_title">Compétences clés</span></h3>
+          <div class="skill-tags">
+            <span data-i18n="sk1">Global CS Strategy</span>
+            <span data-i18n="sk2">CX Transformation</span>
+            <span data-i18n="sk3">Omnichannel Architecture</span>
+            <span data-i18n="sk4">AI & Automation Integration</span>
+            <span data-i18n="sk5">Order-to-Cash</span>
+            <span data-i18n="sk6">BPO Strategy</span>
+            <span data-i18n="sk7">CLV Management</span>
+            <span data-i18n="sk8">Change Management</span>
+            <span data-i18n="sk9">KPI / OKR Frameworks</span>
+            <span data-i18n="sk10">Data-Driven Leadership</span>
+            <span data-i18n="sk11">Premium Brand CX</span>
+            <span data-i18n="sk12">Cross-Functional Collaboration</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3><i class="fas fa-laptop-code"></i> <span data-i18n="skills_tech_title">Stack technologique</span></h3>
+          <div class="tech-items">
+            <div class="tech-item"><span class="tech-cat">ERP / CRM</span><span>SAP · Salesforce · Dynamics · Oracle · Sage</span></div>
+            <div class="tech-item"><span class="tech-cat">BI & Analytics</span><span>Power BI · Cognos</span></div>
+            <div class="tech-item"><span class="tech-cat">Project Mgmt</span><span>Jira · Asana</span></div>
+            <div class="tech-item"><span class="tech-cat" data-i18n="tech_auto">IA & Automation</span><span>No-code · Chatbot · Voice AI</span></div>
+            <div class="tech-item"><span class="tech-cat" data-i18n="tech_other">Autres</span><span>EDI · B2B portals (Elastic Suite)</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="accounts-section">
+        <h3 data-i18n="accounts_title">Comptes clés gérés</h3>
+        <div class="accounts-grid">
+          <div class="account">Amazon</div>
+          <div class="account">Zalando</div>
+          <div class="account">Decathlon</div>
+          <div class="account">Sports Direct</div>
+          <div class="account">ECI</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FORMATION -->
+  <section id="formation">
+    <div class="container">
+      <div class="section-label" data-i18n="edu_label">Académique</div>
+      <h2 class="section-title" data-i18n="edu_title">Formation & Certifications</h2>
+      <div class="edu-grid">
+        <div class="edu-card">
+          <div class="edu-icon"><i class="fas fa-graduation-cap"></i></div>
+          <div class="edu-body">
+            <span class="edu-year">1985 – 1989</span>
+            <h3 data-i18n="edu1_title">Master — Langues Étrangères appliquées au Commerce International</h3>
+            <p data-i18n="edu1_sub">Anglais · Italien</p>
+            <p class="edu-school"><i class="fas fa-university"></i> Université de Savoie, Chambéry</p>
+          </div>
+        </div>
+        <div class="edu-card">
+          <div class="edu-icon"><i class="fas fa-school"></i></div>
+          <div class="edu-body">
+            <span class="edu-year">1982 – 1985</span>
+            <h3 data-i18n="edu2_title">Baccalauréat A5</h3>
+            <p data-i18n="edu2_sub">Anglais · Italien · Espagnol</p>
+            <p class="edu-school"><i class="fas fa-university"></i> Lycée Pierre du Terrail, Pontcharra</p>
+          </div>
+        </div>
+        <div class="edu-card highlight">
+          <div class="edu-icon"><i class="fas fa-robot"></i></div>
+          <div class="edu-body">
+            <span class="edu-year in-progress" data-i18n="edu3_year">En cours — 2026</span>
+            <h3 data-i18n="edu3_title">AI Consultant Programme</h3>
+            <p data-i18n="edu3_sub">Stratégie IA · Intégration business · No-code</p>
+            <p class="edu-school"><i class="fas fa-university"></i> Studeria</p>
+            <span class="badge-progress" data-i18n="edu3_badge">Certification en cours</span>
+          </div>
+        </div>
+        <div class="edu-card">
+          <div class="edu-icon"><i class="fas fa-cogs"></i></div>
+          <div class="edu-body">
+            <span class="edu-year" data-i18n="edu4_year">Complété</span>
+            <h3 data-i18n="edu4_title">No-Code & Automation</h3>
+            <p data-i18n="edu4_sub">Workflows automatisés · Optimisation CS · Productivité équipes</p>
+            <p class="edu-school"><i class="fas fa-university"></i> Alegria</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BRANDS -->
+  <section id="brands">
+    <div class="container">
+      <div class="section-label" data-i18n="brands_label">Portfolio</div>
+      <h2 class="section-title" data-i18n="brands_title">Marques accompagnées</h2>
+      <div class="brands-grid">
+        <div class="brand-item">Shark</div><div class="brand-item">Nolan</div>
+        <div class="brand-item">Bering</div><div class="brand-item">Segura</div>
+        <div class="brand-item">Cairn</div><div class="brand-item">Casco</div>
+        <div class="brand-item">Aqualung</div><div class="brand-item">Apex</div>
+        <div class="brand-item">Aquasphere</div><div class="brand-item">Dr. Martens</div>
+        <div class="brand-item">Vans</div><div class="brand-item">Reef</div>
+        <div class="brand-item">7 For All Mankind</div>
+        <div class="brand-item">KerrHawe</div><div class="brand-item">Materis Paints</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-label" data-i18n="contact_label">Contact</div>
+      <h2 class="section-title" data-i18n="contact_title">Travaillons ensemble</h2>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <p class="contact-intro" data-i18n="contact_intro">Disponible pour des missions de direction, conseil en transformation CX, stratégie IA ou accompagnement d'équipes service client.</p>
+          <div class="contact-items">
+            <a href="mailto:fatima1967@me.com" class="contact-item">
+              <i class="fas fa-envelope"></i><span>fatima1967@me.com</span>
+            </a>
+            <a href="tel:+33658137599" class="contact-item">
+              <i class="fas fa-phone"></i><span>+33 6 58 13 75 99</span>
+            </a>
+            <div class="contact-item">
+              <i class="fas fa-map-marker-alt"></i><span>Le Cannet, France</span>
+            </div>
+            <a href="https://linkedin.com/in/fatima-abdelkader-29181323" target="_blank" class="contact-item">
+              <i class="fab fa-linkedin"></i><span>linkedin.com/in/fatima-abdelkader-29181323</span>
+            </a>
+          </div>
+        </div>
+        <div class="contact-visual">
+          <a href="assets/Fatima_Abdelkader_CV.pdf" download class="cv-download">
+            <i class="fas fa-file-pdf"></i>
+            <p data-i18n="cv_label">Curriculum Vitæ</p>
+            <small>Fatima Abdelkader — Global CS Director</small>
+            <span class="cv-download-btn"><i class="fas fa-download"></i> <span data-i18n="cv_download">Télécharger le PDF</span></span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <span class="footer-logo">FA</span>
+      <p data-i18n="footer_copy">© 2026 Fatima Abdelkader · Global Customer Service Director</p>
+      <div class="footer-links">
+        <a href="mailto:fatima1967@me.com"><i class="fas fa-envelope"></i></a>
+        <a href="https://linkedin.com/in/fatima-abdelkader-29181323" target="_blank"><i class="fab fa-linkedin"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
